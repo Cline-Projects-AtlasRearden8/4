@@ -1,0 +1,13 @@
+Problem: A registered nurse and AI author who transitioned from healthcare to technology wants to study chess openings and tactics during breaks using a work laptop that has no internet access and strict data privacy policies. She cannot use mainstream chess platforms (Chess.com, Lichess) because they require account creation, upload game data to servers, and collect behavioral metrics for advertising profiles—directly conflicting with her workplace's data restrictions and her personal commitment to patient privacy. She needs free chess tools that run entirely offline with zero account requirements, but has no reliable way to find them amid scattered, undocumented repositories.
+
+Who: Privacy-conscious chess players, particularly healthcare professionals, beginners, and intermediate players who cannot or will not create accounts on online platforms. This includes clinicians, therapists, and other professionals bound by confidentiality agreements, as well as anyone who values digital discretion. The group overlaps with Dylan Asdale's audience of beginners and professionals seeking local-first AI and automation tools.
+
+Today: They either create accounts on major platforms (exposing game data and habits to collection and profiling), use software that silently phones home for validation, or abandon chess improvement entirely. Some spend hours searching GitHub and random websites for offline-capable tools, only to find abandoned projects, binary-only builds without source, or software that requires occasional online checks that break during offline work sessions. The pain is wasted time, lost improvement opportunities, and constant compromise of personal principles.
+
+Alternatives:
+1. Chess.com — requires mandatory account, all analysis and game data stored on servers, behavioral profiling for ads, no true offline mode; the "offline" app still syncs to account on first launch.
+2. Lichess — free and open-source but still requires account creation, all game data stored server-side, no fully standalone offline mode without prior online authentication.
+
+Why this wins: A curated, categorized directory of genuinely free, offline-capable chess tools (opening databases, puzzle trainers, analysis utilities) that require zero account creation, with portable builds, source availability, and clear MIT/BSD licensing. Every entry is verified to run locally without internet connections after initial download, with explicit privacy guarantees. Categories map directly to user needs (opening study, tactics training, game analysis, engine UIs) rather than forcing users into a one-size-fits-all platform.
+
+VERDICT: BUILD
